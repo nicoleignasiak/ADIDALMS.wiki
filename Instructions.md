@@ -1,0 +1,1 @@
+To build and run our code are one and the same. To run our LMS, click on the <>Code tab in the upper left hand corner of the screen. Then on the first li
