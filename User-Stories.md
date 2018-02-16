@@ -4,6 +4,6 @@ US1:2 User can enter in universal username, user, in the username text box and i
 
 US1:3 User can enter in universal password, pass, in the password text box, and it will show the number or character entered in in circle form to hide the password. **Devin S**
 
-US1:4 After username and password are entered in validly, the user can click the login button and will see the ADIDALMS logo and the names of pre-loaded classes. **Gabe Brown**
+US1:4 After username and password are entered in validly, the user can click the login button and will be taken to the courses page and will see the ADIDALMS logo and the names of pre-loaded classes. **Gabe B**
 
-US1:5 After the username and password are entered in not validly, the user click the login button and an error will be thrown telling them to enter in the correct information. **Devin S**
+US1:5 After the username and password are entered in not validly, the user can click the login button and an error will be thrown telling them to enter in the correct information. **Devin S**
