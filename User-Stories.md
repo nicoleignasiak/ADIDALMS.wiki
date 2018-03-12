@@ -7,3 +7,7 @@ US1:3 User can enter in universal password, pass, in the password text box, and 
 US1:4 After username and password are entered in validly, the user can click the login button and will be taken to the courses page and will see the ADIDALMS logo and the names of pre-loaded classes. **Gabe B**
 
 US1:5 After the username and password are entered in not validly, the user can click the login button and an error will be thrown telling them to enter in the correct information. **Devin S**
+
+US2:1 After opening the courses page, the user can click on any of the pre-loaded classes and will see a home page for the class that they clicked on containing a link to the syllabus for the class. 
+
+US2:2 
