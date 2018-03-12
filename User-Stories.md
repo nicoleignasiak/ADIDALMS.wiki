@@ -10,4 +10,6 @@ US1:5 After the username and password are entered in not validly, the user can c
 
 US2:1 After opening the courses page, the user can click on any of the pre-loaded classes and will see a home page for the class that they clicked on containing a link to the syllabus for the class. 
 
-US2:2 
+US2:2 The user can click the link to the syllabus for a pre-loaded course and the syllabus will be displayed on the screen.
+
+US2:3 
