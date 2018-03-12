@@ -12,4 +12,4 @@ US2:1 After opening the courses page, the user can click on any of the pre-loade
 
 US2:2 The user can click the link to the syllabus for a pre-loaded course and the syllabus will be displayed on the screen.
 
-US2:3 
+US2:3 The user can click on a button on the screen labeled "Logout" and will be logged out of the system and be taken back to the login page, where they can re-enter the universal username and password (given in the user stories from the first cycle) to log into the page again.
