@@ -1,8 +1,8 @@
 US2:1 On any page after the login page, the user can click on a button on the screen labeled "Logout" and will be logged out of the system and be taken back to the login page, where they can re-enter the universal username and password (given in the user stories from the first cycle) to log into the page again. **Devin S**
 
-US2:2 On the login page, if user is a professor they can enter in universal username, prof, in the username text box and it will show in that text box.
+US2:2 On the login page, if user is a professor they can enter in universal username, prof, in the username text box and it will show in that text box. **Nicole I**
 
-US2:3 On the login page, if user is a student they can enter in universal username, student, in the username text box and it will show in that text box. 
+US2:3 On the login page, if user is a student they can enter in universal username, student, in the username text box and it will show in that text box. **
 
 US2:4 On the login page, either type of user can enter in universal password, pass, in the password text box, and it will show the number or character entered in in circle form to hide the password.
 
