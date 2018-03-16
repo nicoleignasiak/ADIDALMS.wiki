@@ -6,7 +6,7 @@ US2:3 On the login page, if user is a student they can enter in universal userna
 
 US2:4 On the login page, either type of user can enter in universal password, pass, in the password text box, and it will show the number or character entered in in circle form to hide the password. **Devin S**
 
-US2:5 After being logged into the courses homepage, the user can click directly on any of the pre-loaded classes and will see a home page for the class that they clicked on containing a tool bar for different items. **Gabe B**
+US2:5 After being logged into the courses homepage, the user can click directly on any of the pre-loaded classes and will see a home page for the class that they clicked on containing syllabus button in the tool bar. **Gabe B**
 
 US2:6 After on any one of the pre-loaded classes homepage, the user can click the "Syllabus" tab/button and they will see the page change and will see the syllabus page. **Nicole I**
 
@@ -14,4 +14,4 @@ US2:7 On the syllabus page, if the user is a student, they can click on the link
 
 US2:8 On the syllabus page, if the user is a professor, they can click on the "Choose File" button and they will see a pop up open for their files. **Nicole I**
 
-US2:9 On the pop up to select a syllabus file for the professor, they should search their computer for the desired syllabus file, select it and it will show it is selected, and click done on the pop up and they will taken back to the syllabus page and will see the link of the syllabus on the page. **Nicole I**
+US2:9 On the pop up to select a syllabus file for the professor, they should search their computer for the desired syllabus file, select it and it will show it is selected, and click done on the pop up and they will taken back to the syllabus page and will see the link of the syllabus uploaded to the page. **Nicole I**
