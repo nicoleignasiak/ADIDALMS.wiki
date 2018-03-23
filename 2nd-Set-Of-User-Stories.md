@@ -16,7 +16,7 @@ US2:5 After being logged into the courses homepage, the user can click directly 
 
 US2:6 After on any one of the pre-loaded classes homepage, the user can click the "Syllabus" tab/button and they will see the page change and will see the syllabus page. **Nicole I**
 
-US2:7 On the syllabus page, if the user is a student, they can click on the link to the uploaded syllabus and they will see it downloaded to their computer. **Gabe B**
+US2:7 On the syllabus page, if the user is a student, they can click on the link ("here" words) to the uploaded syllabus and they will see it downloaded to their computer. **Gabe B**
 
 US2:8 On the syllabus page, if the user is a professor, they can click on the "Choose File" button and they will see a pop up open for their files. **Nicole I**
 
