@@ -20,6 +20,6 @@ US2:7 On the syllabus page, if the user is a student, they can click on the link
 
 US2:8 On the syllabus page, if the user is a professor, they can click on the "Choose File" button and they will see a pop up open for their files. **Nicole I**
 
-US2:9 On the pop up to select a syllabus file for the professor, they should search their computer for the desired syllabus file, select it by clicking on it and it will show it is selected. **Nicole I**
+US2:9 On the pop up to select a syllabus file for the professor, they should search their computer for the desired syllabus file (doc or pdf), select it by clicking on it and it will show it is selected. **Nicole I**
 
 US2:10 On the pop up to select a syllabus file for the professor, they should click the done or choose button on the pop up and they will see that they are taken back to the syllabus page and will see the link of the syllabus uploaded to the page as a button. **Nicole I**
