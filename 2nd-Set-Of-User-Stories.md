@@ -12,7 +12,7 @@ US1:5 After the username and password are entered in not validly, the user can c
 
 US2:1 On any page after the login page, the user can click on a button on the screen labeled "Logout" and will be logged out of the system and be taken back to the login page, where they can re-enter the universal username and password (given in the user stories from the first and second cycle) to log into the page again. **Devin S**
 
-US2:5 After being logged into the courses homepage, the user can click directly on any of the pre-loaded classes and will see a home page for the class that they clicked on containing a syllabus button in the tool bar and an updates box. **Gabe B**
+US2:5 After being logged into the courses homepage, the user can click directly on any of the pre-loaded classes and will see a home page for the class that they clicked on containing a syllabus button in the tool bar. **Gabe B**
 
 US2:6 After on any one of the pre-loaded classes homepage, the user can click the "Syllabus" tab/button and they will see the page change and will see the syllabus page. **Nicole I**
 
