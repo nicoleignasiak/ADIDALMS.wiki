@@ -2,4 +2,8 @@ US3:1 When the user clicks the logout button on any of the pages, they will be t
 
 US3:2 On any of the students course Homepage, the user will be able to click on the syllabus button and it will be able to view and download the course syllabus. - Devin
 
-US3:3 
+US3:3 On any of the course homepages if a professor, they can click on the add update button and they will see an add update pop up appear. 
+
+US3:4 On the update pop up on any of the course homepages if a professor, they can type in the update they want to add and it will appear in the box.
+
+US3:5  On the update pop up on any of the course homepages if a professor, after entering in their update they can click upload update and they will see the update box with the new update they just added in it. 
