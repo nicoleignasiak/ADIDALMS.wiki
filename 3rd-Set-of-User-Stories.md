@@ -8,4 +8,4 @@ US3:4 On the update pop up on any of the course homepages if a professor, they c
 
 US3:5  On the update pop up on any of the course homepages if a professor, after entering in their update they can click upload update and they will see the update box with the new update they just added in it. -Nicole
 
-US3:6 On any of the courses pages if a student, they can click on the schedule tab and will see the schedule page. -Nicole 
+US3:6 On any of the courses pages if a student, they can click on the schedule tab and will see the schedule page. -Gabe
