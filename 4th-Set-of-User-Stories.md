@@ -10,4 +10,4 @@ US4:5 On the schedule page when a student after selecting a class to register, t
 
 US4:6 On the schedule page when a student, they can click on the drop class button and they will see their page change to be able to select a class to drop. -Nicole
 
-US4:7 A professor will be able to upload a syllabus on his/her side that a student in that class will then be able to view in a new window and download if he/she wishes on the student side. 
+US4:7 A professor will be able to upload a syllabus on his/her side that a student in that class will then be able to view in a new window and download if he/she wishes on the student side. -Devin & Gabe
