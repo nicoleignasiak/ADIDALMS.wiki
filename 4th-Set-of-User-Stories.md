@@ -7,3 +7,5 @@ US4:3 On the schedule page when a student, the student will be able to search fo
 US4:4 On the schedule page when a student, the student will be able to select a class from a list and see that class highlighted. -Nicole
 
 US4:5 On the schedule page when a student after selecting a class to register, they can click add class and will see the class added to their schedule on the page. -Nicole
+
+US4:6 On the schedule page when a student, they can click on the drop class button and they will see their page change to be able to select a class to drop. -Nicole
