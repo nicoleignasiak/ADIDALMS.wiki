@@ -5,3 +5,5 @@ US4:2 When the user clicks on a syllabus from a students course page, it will op
 US4:3 On the schedule page when a student, the student will be able to search for a class to register for and will see related classes in a classes box. -Nicole
 
 US4:4 On the schedule page when a student, the student will be able to select a class from a list and see that class highlighted. -Nicole
+
+US4:5 On the schedule page when a student after selecting a class to register, they can click add class and will see the class added to their schedule on the page. -Nicole
