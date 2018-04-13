@@ -10,4 +10,6 @@ US4:5 On the schedule page when a student after selecting a class to register, t
 
 US4:6 On the schedule page when a student, they can click on the drop class button and they will see their page change to be able to select a class to drop. -Nicole
 
-US4:7 
+US4:7 The user will see more organized design of pages. - Gabe
+
+US4:8 The professor will be able to upload a syllabus that the student will then be able to view/download. (This is not one that we will implement, but are leaving in for another group to continue our work).
