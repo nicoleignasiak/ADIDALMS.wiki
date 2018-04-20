@@ -2,7 +2,7 @@ US4:1 On any of the pages other than the Index (Login) page, the user will be ab
 
 US4:2 When the user clicks on a syllabus from a students course page, it will open a new window with the syllabus in it and the user will see that. - Gabe
 
-US4:3 On the courses homepage page when a student, the student will be able to type into the search box a class to search, click on the search button, and will see related classes in a classes box show. -Nicole
+US4:3 On the courses homepage page when a student, the student will be able to type into the search box a class to search (whole class or just a word of the class), click on the search button, and will see related classes in a classes box show. -Nicole
 
 US4:4 On the courses homepage when a student, the student will be able to select a class from a list and see that class highlighted. -Nicole
 
